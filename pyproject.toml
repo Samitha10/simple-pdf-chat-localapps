@@ -1,0 +1,15 @@
+[project]
+name = "simple-pdf-chat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chonkie>=1.7.0",
+    "ipykernel>=7.3.0",
+    "jsonschema>=4.26.0",
+    "langchain-text-splitters>=1.1.2",
+    "liteparse>=2.9.0",
+    "qdrant-client[fastembed]>=1.18.0",
+    "rich>=15.0.0",
+]
