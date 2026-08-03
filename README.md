@@ -46,10 +46,10 @@ These models allow you to run local inference services without hosting on extern
 3. LFM 230M
 4. LFM 350M
 5. Qwen 3.0 0.6B, 1.7B
-6. Qwen 3.5 0.8B 
+6. Qwen 3.5 0.8B, 2B
 7. Gemma 3 1B
 8. Llama 3.2 1B
-9. And other models in 0-2B params
+9. And other models in 0-2B params for low end systems
 
 
 These tools make it easy to perform local inference and expose models as APIs, making it accessible from anywhere.
