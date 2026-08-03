@@ -10,6 +10,8 @@ dependencies = [
     "jsonschema>=4.26.0",
     "langchain-text-splitters>=1.1.2",
     "liteparse>=2.9.0",
+    "openai>=2.52.0",
     "qdrant-client[fastembed]>=1.18.0",
     "rich>=15.0.0",
+    "streamlit>=1.60.0",
 ]
